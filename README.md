@@ -2,8 +2,8 @@
 
 AI and data engineer in Houston, TX. I build LLM applications that have to work on real, messy data: retrieval, agents, evaluation pipelines and the data infrastructure underneath them.
 
-- **Now:** Software Development Engineer at AbbVie. I build an enterprise AI search tool used for 5K+ queries a month, and the pipelines behind it that process 100K+ documents and 10+ GB of data a day on AWS.
-- **Before:** Software Engineer at Tata Consultancy Services, building document automation and reporting for financial-services clients, where the team cut processing time by about 40%.
+- **Focus:** retrieval and RAG systems, tool-calling agents, LLM evaluation and observability, and the data pipelines that feed them.
+- **Experience:** 5+ years building software and data systems, from document automation and reporting to enterprise AI search running on AWS.
 - **Education:** MS in Data Science, University of Houston.
 - **Certifications:** AWS Machine Learning Engineer, Solutions Architect, Data Engineer and Developer (Associate), and Azure Solutions Architect Expert.
 
