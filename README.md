@@ -7,6 +7,8 @@ AI and data engineer in Houston, TX. I build LLM applications that have to work 
 - **Education:** MS in Data Science, University of Houston.
 - **Certifications:** AWS Machine Learning Engineer, Solutions Architect, Data Engineer and Developer (Associate), and Azure Solutions Architect Expert.
 
+**Live demos you can try in the browser: [kollaprudvi79-ai.github.io](https://kollaprudvi79-ai.github.io)**
+
 ### Projects
 
 | Project | What it shows |
@@ -24,4 +26,4 @@ AI and data engineer in Houston, TX. I build LLM applications that have to work 
 **Data:** PySpark, Airflow, dbt, Snowflake, Redshift, PostgreSQL, SQL Server
 **Cloud:** AWS, Azure, Google Cloud, Docker, Kubernetes, CI/CD
 
-[LinkedIn](https://www.linkedin.com/in/prudhvi-kolla)
+[Portfolio and live demos](https://kollaprudvi79-ai.github.io) · [LinkedIn](https://www.linkedin.com/in/prudhvi-kolla)
